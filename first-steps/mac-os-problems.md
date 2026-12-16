@@ -72,13 +72,13 @@ EOT
 
 ```
     {
-      "name": "org.entcore~infra~4.6-explorer-SNAPSHOT",
+      "name": "org.entcore~infra~7.0-SNAPSHOT",
       "waitDeploy": true,
       "config": {
         "port": 8001,
         ...
         "neo4jConfig": {
-          "server-uri": "http://neo4j:7474/db/data/",
+          "server-uri": "http://host.docker.internal:7474/db/data/",
           "slave-readonly": false,
           "username": "neo4j",
           "password": "ThePasswordYouJustSet",

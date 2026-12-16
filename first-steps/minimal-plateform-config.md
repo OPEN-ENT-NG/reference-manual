@@ -2,11 +2,9 @@
 
 ## Integration Test
 
-From recette Springboard
-
-    $ ./build.sh integrationTest
-    
-It should give you students/parents/teachers data + basic roles thru src/test/scala/org/entcore/test/simulations/IntegrationTest.scala    
+> **Warning**
+>
+> `./build.sh integrationTest` used to load students/parents/teachers data and basic roles. It is currently not usable with the springboard (see [Integration Test](install-with-docker.md#integration-test)): import a structure with the admin v2 or manually, as described below.
 
 ## Admin v2
 
