@@ -37,3 +37,6 @@ Follow [First Steps](first-steps/index.md) instructions
 [2] [Learning Managment System](https://en.wikipedia.org/wiki/Learning_management_system)
 
 [3] [Massive Open Online Course](https://en.wikipedia.org/wiki/Massive_open_online_course)
+
+
+Ce dépôt est un miroir officiel du dépôt Edifice : https://github.com/edificeio/reference-manual
